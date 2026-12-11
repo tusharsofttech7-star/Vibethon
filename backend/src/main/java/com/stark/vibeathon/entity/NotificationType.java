@@ -1,0 +1,14 @@
+package com.stark.vibeathon.entity;
+
+public enum NotificationType {
+    RESERVATION_CONFIRMED,
+    RESERVATION_UPDATED,
+    RESERVATION_CANCELLED,
+    CHECKED_IN,
+    TABLE_SEATED,
+    DINING_COMPLETED,
+    NO_SHOW_MARKED,
+    WAITLIST_JOINED,
+    WAITLIST_ASSIGNED,
+    SYSTEM
+}
